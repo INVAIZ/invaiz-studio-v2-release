@@ -1,5 +1,10 @@
 [
   {
+    "version": "v2.6.2",
+    "type": "hotfix",
+    "file-name": "v2.6.2-major-hotfix.md"
+  },
+  {
     "version": "v2.6.1",
     "type": "main",
     "file-name": "v2.6.1-major-main.md"
